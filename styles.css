@@ -76,6 +76,7 @@ tr {
 td {
     padding: 25px;
     vertical-align: middle;
+    width:50%;
 }
 
 .cell_text {
