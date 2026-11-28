@@ -80,7 +80,7 @@ td {
 }
 
 .cell_text {
-    width: 55%;
+    width: 50%;
     border-left: 6px solid #cc0000;
     border-top-left-radius: 10px;
     border-bottom-left-radius: 10px;
