@@ -78,7 +78,7 @@ td {
     vertical-align: middle;
     width:50%;
 }
-
+/*
 .cell_text {
     width: 50%;
     border-left: 6px solid #cc0000;
@@ -107,7 +107,7 @@ td {
 
 .cell_text li {
     margin-bottom: 8px;
-}
+}*/
 
 .btn-detail {
     display: inline-block;
@@ -123,16 +123,16 @@ td {
 .btn-detail:hover {
     background-color: #990000;
 }
-
+/*
 .cell_img {
     width: 50%;
     text-align: center;
     border-top-right-radius: 10px;
     border-bottom-right-radius: 10px;
 }
-
+*/
 .img {
-    width: 100%;
+    width: 50%;
     max-width: 400px;
     height: 240px;
     object-fit: cover;
